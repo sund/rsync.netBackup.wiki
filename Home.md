@@ -7,6 +7,16 @@ A simple script with a config file that can backup:
 * logging.
 * email reporting fail or success.
 
+### Types of backups
+* Simple folder to folder
+* Compressed archive to a remote folder
+  * Compressed archive to a remote folder with time-stamped, rotated archives
+* [auto-mysql-backup-style](http://sourceforge.net/projects/automysqlbackup/) with a rotated, compressed files for:
+  + daily
+  + latest
+  + monthly
+  + weekly
+
 ## Resources
 
 [rsync.net Mac Sync Page](http://www.rsync.net/resources/howto/mac_rsync.html)  
