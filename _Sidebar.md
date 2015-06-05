@@ -1,4 +1,4 @@
 * [Install](install)
-* Simple Configuration
-* Advanced Configuration
-* Troubleshooting
+* [Simple Configuration](Simple Configuration)
+* [Advanced Configuration](Advanced Configuration)
+* [Troubleshooting](Troubleshooting)
