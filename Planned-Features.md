@@ -2,6 +2,8 @@
 
 * detection of system type/architecture for specific functions/features. (i.e. Mac OS X may need ```caffeinate```
 * use only ssh keys; config use of specific keys.
+* zip or gzip files or to archive?
+* remove old backups? (mysql backup-like system)
 
 ## Example Run Logic
 
