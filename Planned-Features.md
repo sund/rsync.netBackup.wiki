@@ -1,6 +1,7 @@
 # Features for v1.0
 
 * detection of system type/architecture for specific functions/features. (i.e. Mac OS X may need ```caffeinate```
+* use only ssh keys; config use of specific keys.
 
 ## Example Run Logic
 
