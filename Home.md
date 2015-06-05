@@ -9,4 +9,5 @@ A simple script with a config file that can backup:
 
 ## Resources
 
-[rsync.net Mac Sync Page](http://www.rsync.net/resources/howto/mac_rsync.html)
+[rsync.net Mac Sync Page](http://www.rsync.net/resources/howto/mac_rsync.html)  
+[ServerFault](http://serverfault.com/questions/345665/how-to-parse-and-convert-ini-file-into-bash-array-variables)
