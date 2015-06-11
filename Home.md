@@ -10,8 +10,8 @@ A simple script with a config file that can backup:
 ### Types of backups
 * Simple copy :: folder to folder: always push changes, if a file is deleted it is not deleted on the destination.
 * Simple mirror :: If a file is deleted on source, it is deleted on destination.
-* Compressed Archive to a remote folder
-  * Compressed archive to a remote folder with time-stamped, rotated archives
+* Compressed Archive to a remote folder :: A source folder is compressed and copied to the destination with a time stamp. IE: foldername-2:30_12-2-2015.tgz
+* Compressed archive to a remote folder with time-stamped, rotated archives :: IE: foldername-2:30_12-2-2015.tgz, foldername-2:30_12-1-2015.tgz
 * [auto-mysql-backup-style](http://sourceforge.net/projects/automysqlbackup/) with rotated, compressed files for:
   + daily
   + latest
