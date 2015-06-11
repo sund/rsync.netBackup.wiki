@@ -8,8 +8,9 @@ A simple script with a config file that can backup:
 * email reporting fail or success.
 
 ### Types of backups
-* Simple folder to folder
-* Compressed archive to a remote folder
+* Simple copy :: folder to folder: always push changes, if a file is deleted it is not deleted on the destination.
+* Simple mirror :: If a file is deleted on source, it is deleted on destination.
+* Compressed Archive to a remote folder
   * Compressed archive to a remote folder with time-stamped, rotated archives
 * [auto-mysql-backup-style](http://sourceforge.net/projects/automysqlbackup/) with rotated, compressed files for:
   + daily
