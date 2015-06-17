@@ -2,3 +2,4 @@
 * [Configuration](Configuration)
 * [Troubleshooting](Troubleshooting)
 * [Design Notes](Design Notes)
+* [Planned Features](Planned Features)
